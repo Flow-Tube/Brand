@@ -698,11 +698,11 @@
    "theme": "dark",
    "animated": false,
    "format": "svg",
-   "width": 193,
+   "width": 192,
    "height": 32,
-   "alt": "Downloads: 204k+",
+   "alt": "Downloads: 208k+",
    "href": "https://github.com/Flow-Tube/Flow-Desktop/releases",
-   "bytes": 5246
+   "bytes": 5385
   },
   {
    "path": "badges/split/desktop-downloads-light.svg",
@@ -711,11 +711,11 @@
    "theme": "light",
    "animated": false,
    "format": "svg",
-   "width": 193,
+   "width": 192,
    "height": 32,
-   "alt": "Downloads: 204k+",
+   "alt": "Downloads: 208k+",
    "href": "https://github.com/Flow-Tube/Flow-Desktop/releases",
-   "bytes": 5246
+   "bytes": 5385
   },
   {
    "path": "badges/split/desktop-light.svg",
@@ -765,9 +765,9 @@
    "format": "svg",
    "width": 190,
    "height": 32,
-   "alt": "Downloads: 373k+",
+   "alt": "Downloads: 375k+",
    "href": "https://github.com/Flow-Tube/Flow/releases",
-   "bytes": 5616
+   "bytes": 5555
   },
   {
    "path": "badges/split/downloads-light.svg",
@@ -778,9 +778,9 @@
    "format": "svg",
    "width": 190,
    "height": 32,
-   "alt": "Downloads: 373k+",
+   "alt": "Downloads: 375k+",
    "href": "https://github.com/Flow-Tube/Flow/releases",
-   "bytes": 5616
+   "bytes": 5555
   },
   {
    "path": "badges/split/flowneuro-dark.svg",
@@ -867,11 +867,11 @@
    "theme": "dark",
    "animated": false,
    "format": "svg",
-   "width": 205,
+   "width": 202,
    "height": 32,
-   "alt": "Backers: 30 backers",
+   "alt": "Backers: 31 backers",
    "href": "https://opencollective.com/flow-tube",
-   "bytes": 6294
+   "bytes": 6219
   },
   {
    "path": "badges/split/opencollective-light.svg",
@@ -880,11 +880,11 @@
    "theme": "light",
    "animated": false,
    "format": "svg",
-   "width": 205,
+   "width": 202,
    "height": 32,
-   "alt": "Backers: 30 backers",
+   "alt": "Backers: 31 backers",
    "href": "https://opencollective.com/flow-tube",
-   "bytes": 6294
+   "bytes": 6219
   },
   {
    "path": "badges/split/reddit-dark.svg",
@@ -2039,9 +2039,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,350 stars as of 2026-12-28",
+   "alt": "Star history: 4,372 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow/stargazers",
-   "bytes": 82952
+   "bytes": 82735
   },
   {
    "path": "stars/stars-flow-android-dark.svg",
@@ -2052,9 +2052,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,350 stars as of 2026-12-28",
+   "alt": "Star history: 4,372 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow/stargazers",
-   "bytes": 82495
+   "bytes": 82278
   },
   {
    "path": "stars/stars-flow-android-light-animated.svg",
@@ -2065,9 +2065,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,350 stars as of 2026-12-28",
+   "alt": "Star history: 4,372 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow/stargazers",
-   "bytes": 82952
+   "bytes": 82735
   },
   {
    "path": "stars/stars-flow-android-light.svg",
@@ -2078,9 +2078,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,350 stars as of 2026-12-28",
+   "alt": "Star history: 4,372 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow/stargazers",
-   "bytes": 82495
+   "bytes": 82278
   },
   {
    "path": "stars/stars-flow-desktop-dark-animated.svg",
@@ -2091,9 +2091,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 459 stars as of 2026-12-27",
+   "alt": "Star history: 463 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow-Desktop/stargazers",
-   "bytes": 78981
+   "bytes": 77336
   },
   {
    "path": "stars/stars-flow-desktop-dark.svg",
@@ -2104,9 +2104,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 459 stars as of 2026-12-27",
+   "alt": "Star history: 463 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow-Desktop/stargazers",
-   "bytes": 78524
+   "bytes": 76879
   },
   {
    "path": "stars/stars-flow-desktop-light-animated.svg",
@@ -2117,9 +2117,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 459 stars as of 2026-12-27",
+   "alt": "Star history: 463 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow-Desktop/stargazers",
-   "bytes": 78981
+   "bytes": 77336
   },
   {
    "path": "stars/stars-flow-desktop-light.svg",
@@ -2130,9 +2130,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 459 stars as of 2026-12-27",
+   "alt": "Star history: 463 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube/Flow-Desktop/stargazers",
-   "bytes": 78524
+   "bytes": 76879
   },
   {
    "path": "stars/stars-flow-tube-dark-animated.svg",
@@ -2143,9 +2143,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,809 stars as of 2026-12-28",
+   "alt": "Star history: 4,835 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube",
-   "bytes": 69451
+   "bytes": 69757
   },
   {
    "path": "stars/stars-flow-tube-dark.svg",
@@ -2156,9 +2156,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,809 stars as of 2026-12-28",
+   "alt": "Star history: 4,835 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube",
-   "bytes": 68994
+   "bytes": 69300
   },
   {
    "path": "stars/stars-flow-tube-light-animated.svg",
@@ -2169,9 +2169,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,809 stars as of 2026-12-28",
+   "alt": "Star history: 4,835 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube",
-   "bytes": 69451
+   "bytes": 69757
   },
   {
    "path": "stars/stars-flow-tube-light.svg",
@@ -2182,9 +2182,9 @@
    "format": "svg",
    "width": 960,
    "height": 460,
-   "alt": "Star history: 4,809 stars as of 2026-12-28",
+   "alt": "Star history: 4,835 stars as of 2026-12-29",
    "href": "https://github.com/Flow-Tube",
-   "bytes": 68994
+   "bytes": 69300
   }
  ]
 }
