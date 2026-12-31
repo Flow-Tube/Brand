@@ -143,14 +143,14 @@
    "id": "release",
    "icon": "ms:rocket_launch",
    "key": "Release",
-   "value": "v3.0.5",
+   "value": "v3.1.0",
    "href": "https://github.com/Flow-Tube/Flow/releases/latest"
   },
   {
    "id": "downloads",
    "icon": "ms:download",
    "key": "Downloads",
-   "value": "377k+",
+   "value": "387k+",
    "href": "https://github.com/Flow-Tube/Flow/releases"
   },
   {
@@ -164,7 +164,7 @@
    "id": "desktop-downloads",
    "icon": "ms:download",
    "key": "Downloads",
-   "value": "211k+",
+   "value": "215k+",
    "href": "https://github.com/Flow-Tube/Flow-Desktop/releases"
   },
   {
@@ -216,7 +216,7 @@
    "id": "opencollective",
    "icon": "si:opencollective",
    "key": "Backers",
-   "value": "31 backers",
+   "value": "33 backers",
    "href": "https://opencollective.com/flow-tube"
   }
  ],
